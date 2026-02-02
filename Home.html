@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautician Courses - Max Green Skill Development Institute Karachi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Navigation */
+        nav {
+            background: #2c3e50;
+            color: #fff;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo img {
+            height: 50px;
+            width: auto;
+            display: block;
+            border-radius: 5px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 80px;
+            background: linear-gradient(135deg, #01411C 0%, #0C6839 100%);
+            color: #fff;
+            padding: 6rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="rgba(255,255,255,0.1)" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,144C960,149,1056,139,1152,122.7C1248,107,1344,85,1392,74.7L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>') no-repeat bottom;
+            background-size: cover;
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .admission-badge {
+            display: inline-block;
+            background: #fff;
+            color: #01411C;
+            padding: 0.6rem 1.8rem;
+            border-radius: 30px;
+            margin-bottom: 1.5rem;
+            font-weight: bold;
+            font-size: 1.1rem;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            opacity: 0.95;
+        }
+
+        .hero .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.85;
+            margin-bottom: 2rem;
+        }
+
+        .certification-text {
+            background: rgba(255,255,255,0.15);
+            padding: 1rem 2rem;
+            border-radius: 10px;
+            display: inline-block;
+            margin: 2rem 0;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1.2rem 3rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background: #fff;
+            color: #01411C;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+        }
+
+        .btn-secondary {
+            background: rgba(255,255,255,0.2);
+            color: #fff;
+            border: 2px solid #fff;
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-3px);
+        }
+
+        /* Courses Section */
+        .courses {
+            padding: 5rem 2rem;
+            background: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.8rem;
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 3rem;
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .course-card {
+            background: #fff;
+            border-radius: 15px;
+            padding: 2.5rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .course-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(135deg, #01411C 0%, #0C6839 100%);
+        }
+
+        .course-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+
+        .course-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .course-badge {
+            background: linear-gradient(135deg, #01411C 0%, #0C6839 100%);
+            color: #fff;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+
+        .course-card h3 {
+            color: #01411C;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .course-card p {
+            color: #666;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .course-features {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 1.5rem;
+        }
+
+        .course-features li {
+            padding: 0.5rem 0;
+            color: #555;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .course-features li:before {
+            content: "✓";
+            color: #01411C;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .course-btn {
+            display: inline-block;
+            width: 100%;
+            padding: 0.8rem 1.5rem;
+            background: linear-gradient(135deg, #01411C 0%, #0C6839 100%);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .course-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(1,65,28,0.3);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 5rem 2rem;
+            background: #fff;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-item {
+            text-align: center;
+            padding: 2rem;
+            background: linear-gradient(135deg, rgba(1,65,28,0.05) 0%, rgba(12,104,57,0.05) 100%);
+            border-radius: 15px;
+            transition: all 0.3s;
+        }
+
+        .feature-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-item h3 {
+            color: #01411C;
+            margin-bottom: 0.8rem;
+            font-size: 1.3rem;
+        }
+
+        .feature-item p {
+            color: #666;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, #01411C 0%, #0C6839 100%);
+            color: #fff;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .contact-card {
+            background: rgba(255,255,255,0.15);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        .contact-card h3 {
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .contact-card p,
+        .contact-card a {
+            color: #fff;
+            text-decoration: none;
+            display: block;
+            margin: 0.5rem 0;
+        }
+
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            padding: 2rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 0.8rem;
+                font-size: 0.85rem;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .courses-grid,
+            .features-grid,
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="Images/545699008_1164632362388756_1766609887083236766_n.jpg" alt="Max Green Logo">
+                </a>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="Events.html">Events</a></li>
+                <li><a href="OurTeam.html">Our Team</a></li>
+                <li><a href="OurPartners.html">Partners</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="ApplyNow.html">Apply Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="admission-badge">🎉 ADMISSION OPEN - NEW BATCH STARTING</div>
+            <h1>Beautician Courses</h1>
+            <p>Max Green Skill Development Institute Karachi</p>
+            <p class="subtitle">Transform Your Passion into a Rewarding Career</p>
+
+            <div class="certification-text">
+                <strong>Registered with BBSHRRDB (Govt of Sindh) & NVTECH</strong>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="ApplyNow.html" class="btn btn-primary">Apply Now →</a>
+                <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+            </div>
+
+            <p style="margin-top: 2rem; font-size: 1rem;">
+                📞 <a href="tel:+923333900728" style="color: #fff; text-decoration: underline;">+92 333 3900728</a> |
+                <a href="tel:+923703926106" style="color: #fff; text-decoration: underline;">+92 370 3926106</a>
+            </p>
+
+            <div style="margin-top: 2rem; text-align: center;">
+                <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t39.30808-6/605717664_1255956443256347_4315625234827798003_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGZuKBw1lJ-pvcUrxyFqUco2zEudg4qcO7bMS52Dipw7sEczUs_6QO42uvcGJ8_PgMFqQLBOKlB_v_bbet28Fpd&_nc_ohc=qq_lhPbVR1wQ7kNvwGnvF9l&_nc_oc=Adkwq4QLkB4C7kIfFxQ6KmBsTeqCTYAFyU-s1cGn_f48iZw0uRHu-u8zlKi3jol_vTI&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=OtpTL3Cv4yC4n6_1IU_eNQ&oh=00_AfrT5chhGw1rFRGFdkzoroxV3rTO9Sd39q-oITk6DqUYzA&oe=695C831A" alt="Beautician Course" style="max-width: 100%; height: auto; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.3);">
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Showcase Section -->
+    <section style="padding: 4rem 2rem; background: #fff;">
+        <div class="container">
+            <div style="max-width: 900px; margin: 0 auto;">
+                <!-- Announcement Banner -->
+                <div style="background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); color: #fff; padding: 2.5rem 2rem; border-radius: 15px 15px 0 0; text-align: center; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 1rem; text-shadow: 0 2px 10px rgba(0,0,0,0.2);">Admission Open in Beautician Courses for New Batch</h2>
+                    <p style="font-size: 1.3rem; margin-bottom: 0.5rem;">Max Green Skill Development Institute Karachi</p>
+                    <p style="font-size: 1.1rem; opacity: 0.95; margin-top: 1rem; background: rgba(255,255,255,0.15); padding: 0.8rem 1.5rem; border-radius: 8px; display: inline-block; backdrop-filter: blur(10px);">
+                        <strong>Registered with BBSHRRDB (Govt of Sindh) and NVTECH</strong>
+                    </p>
+                </div>
+
+                <!-- Featured Images Gallery -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-top: 1.5rem;">
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi6-2.fna.fbcdn.net/v/t1.6435-9/80795533_107468087433411_109447607926915072_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=833d8c&_nc_ohc=DmD1tHkYz2QQ7kNvwE6a6t4&_nc_oc=AdmI3yAy9XJ05aHOcfFQrdDjEbfy8pmMqNEQXo_HiLygkd3oNSPd_RIg2TySJhDQpM0&_nc_zt=23&_nc_ht=scontent.fkhi6-2.fna&_nc_gid=jW2VydER1Wn4l7ghdBjbFA&oh=00_AfnYX8yWyeU9KWWkH93R9oOlUs1jMgXtOGuvyba_Xw2SoQ&oe=69775DD8"
+                             alt="Max Green Beautician Courses - Admission Open"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi6-2.fna.fbcdn.net/v/t1.6435-9/80752926_105901130923440_5674562885133533184_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_ohc=p06Qbm--kkYQ7kNvwHhkoM2&_nc_oc=AdmSNWFMzc9RhBmIAN_Bjs9g3zmns3-Su8PgVsVnZKE-CAA7n3vk3ClBPdpvM6Dp9CQ&_nc_zt=23&_nc_ht=scontent.fkhi6-2.fna&_nc_gid=cVFd2cC0EiGZcH2Eb7XG7A&oh=00_AfmEwDq9bzvecgv8TzYxikI9lXwgdZ3c4KUObXPooAL0Yw&oe=697765CB"
+                             alt="Max Green Beautician Training Program"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi6-2.fna.fbcdn.net/v/t1.6435-9/80718283_105805654266321_7904376254424416256_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Dim7YKBMpnsQ7kNvwGt63_x&_nc_oc=Admis2fwrybpWbrVboQdsj36H1rZrjPqoDdFlUrmI7vprJEKzawEZywNU0x_6AsDNOk&_nc_zt=23&_nc_ht=scontent.fkhi6-2.fna&_nc_gid=Ga8MpnUr3ve7hJWJnQcHPQ&oh=00_Afl4qtFk05XSHI63YcA6MsaM_Vp5F7NY7rJEn1YTnCnHVA&oe=697746B8"
+                             alt="Max Green Beautician Course Details"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi6-1.fna.fbcdn.net/v/t1.6435-9/80588446_105769140936639_1049077738079518720_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_ohc=WKi70VsjXowQ7kNvwEHQCc4&_nc_oc=AdkcPOJIDgXNkCHE6wh5buqy-eT7zS-wzoXDxTD5APtVpPycQXZdS_oUzyKD3oMJgvo&_nc_zt=23&_nc_ht=scontent.fkhi6-1.fna&_nc_gid=DFJZTsD7z4EO0OWAkF3qYA&oh=00_Afl_qM5b-_uZHkGzXzlTAGS5LLmUFzbYBQzjPKtPkJ-pdg&oe=69775F4C"
+                             alt="Max Green Beautician Skills Training"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi6-2.fna.fbcdn.net/v/t1.6435-9/80249612_107842364062650_7660723343837888512_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=833d8c&_nc_ohc=lWrrzSAyTxIQ7kNvwGci340&_nc_oc=AdmZY407hIycZheSCDesrRoPcR-qj2fRIYKuaq2ka3LyW4766cu84i0oPGBB3D4Aq8g&_nc_zt=23&_nc_ht=scontent.fkhi6-2.fna&_nc_gid=YA_fRRoSzj7fXfzuGZygCg&oh=00_Afmo3Y72T3o3VsnhESU8rU1iR19oGfrwgCcWdEkjxeD-kw&oe=69774815"
+                             alt="Max Green Beautician Professional Training"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi6-1.fna.fbcdn.net/v/t1.6435-9/80894453_113136630199890_3949924209148297216_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=5fjjMKnYby8Q7kNvwEssbNF&_nc_oc=AdmokumHfs6eHfMxOAjeZf763NiQGVkNBXWQcfDAE07D8WO0L3xCczCQCFvNQxZzUis&_nc_zt=23&_nc_ht=scontent.fkhi6-1.fna&_nc_gid=2ux4-4zfDn3UbcdOsxlAAQ&oh=00_AfmUuIPtytehgElv6rSkxsNm6j3jsTS8ucLTM5krnhQvew&oe=69776E4B"
+                             alt="Max Green Beautician Course Gallery"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi6-1.fna.fbcdn.net/v/t1.6435-9/82319144_113136660199887_7434308924443983872_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=0wzNOqtqs5UQ7kNvwGTnB_N&_nc_oc=Adk5wEpcAaIIqo7mSZr0vQ0tdWsrNi6tsGdVH5pHIUFHIUbTR5PCuzFwUNX9qZxIHcE&_nc_zt=23&_nc_ht=scontent.fkhi6-1.fna&_nc_gid=M1wga07XBWp9_a5lYNmrOA&oh=00_Afna80bPsGNc-wWsTR47ojgSZ6PY3n77aJGJK4svrNzB2w&oe=6977699C"
+                             alt="Max Green Beautician Training Center"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi6-2.fna.fbcdn.net/v/t1.6435-9/81552256_113136696866550_4994968277152169984_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_ohc=hIqR6JKdc9QQ7kNvwG0jugu&_nc_oc=Adn0onItk6KgQ2qKJcX_ykDBHFqLUFz1UZX3HfpsJgDEQ3Blp-dj12HuC5QG4VZBssQ&_nc_zt=23&_nc_ht=scontent.fkhi6-2.fna&_nc_gid=FjBH8gz05vnihbfRNW5upA&oh=00_AfmTX_RRr1An0PZd0hRCJT8enK8IiZDFi9cRFHN8daJ5-Q&oe=69775E66"
+                             alt="Max Green Beautician Professional Course"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi6-1.fna.fbcdn.net/v/t1.6435-9/80655540_113136726866547_7173263148655312896_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_EQWmKS3OGQQ7kNvwHmgYCi&_nc_oc=AdkIpdHa-Ks9yGGJ0jFIXFr3-3EXyjkU4M5JPdr37fmBE35lRvGqMgHmoP0m15fGqk8&_nc_zt=23&_nc_ht=scontent.fkhi6-1.fna&_nc_gid=dcAUIozRRJjyHkzYV8-NFg&oh=00_AfmwBBeSUFAnaSDJoD0poYaWkReGiEmDsIyYqVUotsJBPQ&oe=69775EC5"
+                             alt="Beautician Training Excellence"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi6-1.fna.fbcdn.net/v/t1.6435-9/81672291_113136746866545_6649345909559656448_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=eM3pDE1OG2IQ7kNvwG3iMIL&_nc_oc=AdkBExbT9W29kmr5u11kmrpv8nyxP-dBxdbTHoUHSlyGFJ5x3mYaWcyoxG6f3vdeZeQ&_nc_zt=23&_nc_ht=scontent.fkhi6-1.fna&_nc_gid=wysmAAwJGqpVRRJ7Ya35GA&oh=00_Afl4CMo_epdZv_Yj_JsPV-aGpDbOXRwYUOz8HmcFRcAhog&oe=69775211"
+                             alt="Max Green Beautician Academy"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi16-1.fna.fbcdn.net/v/t1.6435-9/81711204_113136786866541_2261700026835140608_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=0bMa3Qql6qUQ7kNvwFUk8y5&_nc_oc=Adkej9cnBvW0tWtBQfaqXNuUKxABlIMazhYFVnQQ4LVjm-l4eIxZsoRaynCEj4nNCeE&_nc_zt=23&_nc_ht=scontent.fkhi16-1.fna&_nc_gid=rUpNUzIWKzY3oH28pRO0YA&oh=00_AflKG5vSfH48aFNfOONVdU5RTk7c00m8isUBop1sO-hf9g&oe=69775460"
+                             alt="Professional Beautician Training"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t1.6435-9/81670214_113136810199872_6910376532703707136_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=vpK1oJNAM0IQ7kNvwEjLbJN&_nc_oc=AdnxA7unRjOcKBXrBgBHdMbFMcRXNJcqbom4KElGRlwgUeVLKpsqwexc83MCdgmtp7A&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=a1e4eEWykQGA8i3CvZuh-w&oh=00_Afk2YqkCZdAYciqdr0xc2isIi6QRWMVODHxrPxatYDkSOA&oe=6977705A"
+                             alt="Beautician Skills Development"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi16-1.fna.fbcdn.net/v/t1.6435-9/80894453_113136630199890_3949924209148297216_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=5fjjMKnYby8Q7kNvwHl-iO4&_nc_oc=AdlhCJlTH2r8deWV3gRy6EF-oHRtAT7C0_FWiRLEZma30PGG7Dla7LYcJ-ocmb_0KOU&_nc_zt=23&_nc_ht=scontent.fkhi16-1.fna&_nc_gid=0MMw-JhCB29pCf25NmvPuQ&oh=00_AfmdUwdjwKXOHiJspW7lOK4Vy1VCXJPzTrNuI07Xr4qsYQ&oe=69776E4B"
+                             alt="Beautician Academy Karachi"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t1.6435-9/82319144_113136660199887_7434308924443983872_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=0wzNOqtqs5UQ7kNvwFjMfpb&_nc_oc=Adk6lrPl4qX7Lztfky_2XCBArFzGXrpWL4Cg36VgVhVJLtiZV-A1J9vPcRbvZzV2Llg&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=B2p7yf9bps6WEYrds_kxlQ&oh=00_AfnaiXTUF-l6Xi6BFRO4ANc3x2C9Syrn2fmVkykVAnFAlQ&oe=6977699C"
+                             alt="Max Green Beautician Training"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t1.6435-9/81552256_113136696866550_4994968277152169984_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_ohc=hIqR6JKdc9QQ7kNvwEFL_tA&_nc_oc=Adl9atGaE1pzFkM_y_95tY_s-XvH6wrSeEAtnwHARHpHfH84InUp3NhIIGiD_Vh55DU&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=m7-jxsbYaoYF_BS3Ke0jKw&oh=00_AflKmNI6pBVFPyY3VyIiJK9WmK0DRyX_ecXrakqUwaVVHA&oe=69775E66"
+                             alt="Professional Beauty Training"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi16-1.fna.fbcdn.net/v/t1.6435-9/80655540_113136726866547_7173263148655312896_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_EQWmKS3OGQQ7kNvwGL_4wq&_nc_oc=AdnlEd0k46kJtoFlcU0qaMaCESWwBQJj5lnzRzvk87ZJoiWHfnUJHNaNVuPrOzozdQI&_nc_zt=23&_nc_ht=scontent.fkhi16-1.fna&_nc_gid=QJLK02UL2ZLdiLDo7Juw-A&oh=00_Afl_vgxKi_qqkw5XsEiKFhC3zphU6QuVlIiWzbmu2QcZFw&oe=69775EC5"
+                             alt="Beautician Training Excellence"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="position: relative; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 10px;">
+                        <img src="https://scontent.fkhi16-1.fna.fbcdn.net/v/t1.6435-9/81672291_113136746866545_6649345909559656448_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=eM3pDE1OG2IQ7kNvwFrD-uM&_nc_oc=AdlPVOakVMRflzzh2stLKr29ym1MliHxctrYZb_OMgUsp2NNsWluNw9IDYbpGYHxifk&_nc_zt=23&_nc_ht=scontent.fkhi16-1.fna&_nc_gid=6cmDHXSO1GTqovjXm1-1mw&oh=00_Afk2heSxVnSi1BKeAbbH2ikhzlR0b-Kmt-1sc62MkJdo2A&oe=69775211"
+                             alt="Max Green Beautician Academy"
+                             style="width: 100%; height: auto; display: block; transition: transform 0.3s;"
+                             onmouseover="this.style.transform='scale(1.05)'"
+                             onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                </div>
+
+                <!-- Call to Action -->
+                <div style="text-align: center; margin-top: 2.5rem;">
+                    <p style="font-size: 1.2rem; color: #333; margin-bottom: 1.5rem; font-weight: 500;">Join our professional beautician training program and start your successful career in the beauty industry</p>
+                    <a href="ApplyNow.html" style="display: inline-block; padding: 1.2rem 3rem; background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); color: #fff; text-decoration: none; border-radius: 50px; font-weight: bold; font-size: 1.1rem; transition: all 0.3s; box-shadow: 0 5px 20px rgba(1,65,28,0.3);" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 10px 30px rgba(1,65,28,0.4)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 5px 20px rgba(1,65,28,0.3)'">Apply Now for New Batch →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses">
+        <div class="container">
+            <h2 class="section-title">Our Beautician Programs</h2>
+            <p class="section-subtitle">Professional training programs designed to make you industry-ready</p>
+
+            <div class="courses-grid">
+                <!-- Basic Course -->
+                <div class="course-card">
+                    <div class="course-icon">✨</div>
+                    <span class="course-badge">NEW BATCH</span>
+                    <h3>Basic Beautician Course</h3>
+                    <p>Comprehensive introduction to beauty treatments, skincare fundamentals, and makeup basics. Perfect for beginners starting their beauty career.</p>
+                    <ul class="course-features">
+                        <li>Skin Care & Facials</li>
+                        <li>Basic Makeup Application</li>
+                        <li>Hair Care Basics</li>
+                        <li>Manicure & Pedicure</li>
+                        <li>Threading Techniques</li>
+                        <li>Hygiene & Sanitation</li>
+                    </ul>
+                    <a href="ApplyNow.html" class="course-btn">Enroll Now</a>
+                </div>
+
+                <!-- Advanced Course -->
+                <div class="course-card">
+                    <div class="course-icon">💄</div>
+                    <span class="course-badge">NEW BATCH</span>
+                    <h3>Advanced Beautician Course</h3>
+                    <p>Master advanced techniques in makeup artistry, bridal makeup, and professional styling. Excel in high-end salons and beauty centers.</p>
+                    <ul class="course-features">
+                        <li>Advanced Makeup Artistry</li>
+                        <li>Bridal Makeup & Styling</li>
+                        <li>Professional Hair Styling</li>
+                        <li>Hair Treatments & Coloring</li>
+                        <li>Threading & Waxing</li>
+                        <li>Spa Treatments</li>
+                    </ul>
+                    <a href="ApplyNow.html" class="course-btn">Enroll Now</a>
+                </div>
+
+                <!-- Professional Diploma -->
+                <div class="course-card">
+                    <div class="course-icon">🎓</div>
+                    <span class="course-badge">NEW BATCH</span>
+                    <h3>Professional Diploma</h3>
+                    <p>Complete certification program covering all aspects of professional beauty services plus business and salon management skills.</p>
+                    <ul class="course-features">
+                        <li>All Basic & Advanced Skills</li>
+                        <li>Salon Management</li>
+                        <li>Business Development</li>
+                        <li>Marketing & Branding</li>
+                        <li>Customer Service</li>
+                        <li>Government Certificate</li>
+                    </ul>
+                    <a href="ApplyNow.html" class="course-btn">Enroll Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Max Green?</h2>
+            <p class="section-subtitle">Your success is our priority</p>
+
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Government Registered</h3>
+                    <p>Official certification from BBSHRRDB (Govt of Sindh), NVTECH, STEVTA, and Trade Testing Board</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">👩‍🏫</div>
+                    <h3>Expert Instructors</h3>
+                    <p>Learn from certified professionals with years of industry experience</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🔧</div>
+                    <h3>Modern Equipment</h3>
+                    <p>Train with professional-grade tools and equipment used in top salons</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">💼</div>
+                    <h3>Job Placement Support</h3>
+                    <p>Career guidance and placement assistance in leading salons</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">👥</div>
+                    <h3>Small Batch Sizes</h3>
+                    <p>Personal attention with limited students per batch for effective learning</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">📜</div>
+                    <h3>Recognized Certificates</h3>
+                    <p>Receive government-recognized certificates upon successful completion</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Testimonials -->
+    <section style="padding: 4rem 2rem; background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); color: #fff;">
+        <div class="container">
+            <h2 class="section-title" style="color: #fff;">What Our Students Say</h2>
+            <p class="section-subtitle" style="color: rgba(255,255,255,0.9);">Real success stories from our beautician graduates</p>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; margin-top: 2.5rem;">
+                <div style="background: rgba(255,255,255,0.15); padding: 2rem; border-radius: 15px; backdrop-filter: blur(10px);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 60px; height: 60px; background: rgba(255,255,255,0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem;">👩</div>
+                        <div>
+                            <h4 style="font-size: 1.2rem; margin-bottom: 0.3rem;">Ayesha Ahmed</h4>
+                            <p style="font-size: 0.9rem; opacity: 0.9;">Advanced Course Graduate, 2024</p>
+                        </div>
+                    </div>
+                    <p style="line-height: 1.8; font-size: 1rem;">"After completing my advanced course at Max Green, I opened my own home salon and now earn Rs. 80,000 monthly. The training was excellent and very practical. The instructors were so supportive!"</p>
+                    <div style="margin-top: 1rem; font-size: 1.2rem;">⭐⭐⭐⭐⭐</div>
+                </div>
+
+                <div style="background: rgba(255,255,255,0.15); padding: 2rem; border-radius: 15px; backdrop-filter: blur(10px);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 60px; height: 60px; background: rgba(255,255,255,0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem;">👩</div>
+                        <div>
+                            <h4 style="font-size: 1.2rem; margin-bottom: 0.3rem;">Fatima Khan</h4>
+                            <p style="font-size: 0.9rem; opacity: 0.9;">Professional Diploma, 2023</p>
+                        </div>
+                    </div>
+                    <p style="line-height: 1.8; font-size: 1rem;">"I'm now working as a senior beautician at a premium salon in Clifton. Max Green not only taught me skills but also helped me build confidence. The job placement support was amazing!"</p>
+                    <div style="margin-top: 1rem; font-size: 1.2rem;">⭐⭐⭐⭐⭐</div>
+                </div>
+
+                <div style="background: rgba(255,255,255,0.15); padding: 2rem; border-radius: 15px; backdrop-filter: blur(10px);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 60px; height: 60px; background: rgba(255,255,255,0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem;">👩</div>
+                        <div>
+                            <h4 style="font-size: 1.2rem; margin-bottom: 0.3rem;">Sarah Ali</h4>
+                            <p style="font-size: 0.9rem; opacity: 0.9;">Basic Course Graduate, 2024</p>
+                        </div>
+                    </div>
+                    <p style="line-height: 1.8; font-size: 1rem;">"As a housewife, this course changed my life! I can now provide beauty services from home and earn Rs. 40,000 monthly. Thank you Max Green for this opportunity!"</p>
+                    <div style="margin-top: 1rem; font-size: 1.2rem;">⭐⭐⭐⭐⭐</div>
+                </div>
+
+                <div style="background: rgba(255,255,255,0.15); padding: 2rem; border-radius: 15px; backdrop-filter: blur(10px);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 60px; height: 60px; background: rgba(255,255,255,0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem;">👩</div>
+                        <div>
+                            <h4 style="font-size: 1.2rem; margin-bottom: 0.3rem;">Zainab Hussain</h4>
+                            <p style="font-size: 0.9rem; opacity: 0.9;">Advanced Course, 2023</p>
+                        </div>
+                    </div>
+                    <p style="line-height: 1.8; font-size: 1rem;">"I specialize in bridal makeup now and charge Rs. 25,000 per bride. The advanced techniques I learned at Max Green made me stand out in the market. Highly recommended!"</p>
+                    <div style="margin-top: 1rem; font-size: 1.2rem;">⭐⭐⭐⭐⭐</div>
+                </div>
+
+                <div style="background: rgba(255,255,255,0.15); padding: 2rem; border-radius: 15px; backdrop-filter: blur(10px);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 60px; height: 60px; background: rgba(255,255,255,0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem;">👩</div>
+                        <div>
+                            <h4 style="font-size: 1.2rem; margin-bottom: 0.3rem;">Nida Malik</h4>
+                            <p style="font-size: 0.9rem; opacity: 0.9;">Professional Diploma, 2024</p>
+                        </div>
+                    </div>
+                    <p style="line-height: 1.8; font-size: 1rem;">"The business and salon management training in the diploma course helped me open my own beauty studio. I now have 3 employees and serve 20+ clients daily!"</p>
+                    <div style="margin-top: 1rem; font-size: 1.2rem;">⭐⭐⭐⭐⭐</div>
+                </div>
+
+                <div style="background: rgba(255,255,255,0.15); padding: 2rem; border-radius: 15px; backdrop-filter: blur(10px);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 60px; height: 60px; background: rgba(255,255,255,0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem;">👩</div>
+                        <div>
+                            <h4 style="font-size: 1.2rem; margin-bottom: 0.3rem;">Rabia Siddiqui</h4>
+                            <p style="font-size: 0.9rem; opacity: 0.9;">Basic Course, 2023</p>
+                        </div>
+                    </div>
+                    <p style="line-height: 1.8; font-size: 1rem;">"The teachers are so patient and skilled. They taught us everything step by step. I got a job at a reputable salon within 2 weeks of completing my course!"</p>
+                    <div style="margin-top: 1rem; font-size: 1.2rem;">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section style="padding: 4rem 2rem; background: #fff;">
+        <div class="container">
+            <h2 class="section-title">Success Stories That Inspire</h2>
+            <p class="section-subtitle">From students to successful entrepreneurs</p>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2.5rem; margin-top: 2.5rem;">
+                <div style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 2.5rem; border-radius: 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+                    <div style="background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); color: #fff; padding: 1.5rem; border-radius: 15px; margin-bottom: 1.5rem; text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 0.5rem;">🏆</div>
+                        <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">From Housewife to Business Owner</h3>
+                        <p style="font-size: 0.95rem; opacity: 0.9;">Maryam's Journey</p>
+                    </div>
+                    <p style="color: #555; line-height: 1.8; margin-bottom: 1rem;">Maryam was a housewife with no prior work experience. After completing our Professional Diploma, she started a home salon. Within 6 months, she expanded to a commercial space and now employs 5 beauticians.</p>
+                    <div style="background: #fff; padding: 1.5rem; border-radius: 10px; border-left: 4px solid #01411C;">
+                        <p style="color: #01411C; font-weight: bold; margin-bottom: 0.5rem;">Current Achievement:</p>
+                        <p style="color: #555; font-size: 0.95rem;">Monthly Revenue: Rs. 300,000+</p>
+                        <p style="color: #555; font-size: 0.95rem;">Employees: 5 trained beauticians</p>
+                        <p style="color: #555; font-size: 0.95rem;">Clients: 100+ regular customers</p>
+                    </div>
+                </div>
+
+                <div style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 2.5rem; border-radius: 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+                    <div style="background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); color: #fff; padding: 1.5rem; border-radius: 15px; margin-bottom: 1.5rem; text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 0.5rem;">💍</div>
+                        <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Top Bridal Makeup Artist</h3>
+                        <p style="font-size: 0.95rem; opacity: 0.9;">Hina's Success</p>
+                    </div>
+                    <p style="color: #555; line-height: 1.8; margin-bottom: 1rem;">Hina completed our Advanced Course and specialized in bridal makeup. She's now one of Karachi's most sought-after bridal artists, booked months in advance for wedding season.</p>
+                    <div style="background: #fff; padding: 1.5rem; border-radius: 10px; border-left: 4px solid #0C6839;">
+                        <p style="color: #01411C; font-weight: bold; margin-bottom: 0.5rem;">Current Achievement:</p>
+                        <p style="color: #555; font-size: 0.95rem;">Bridal Rate: Rs. 40,000 per event</p>
+                        <p style="color: #555; font-size: 0.95rem;">Bookings: 15-20 brides/month</p>
+                        <p style="color: #555; font-size: 0.95rem;">Instagram: 50,000+ followers</p>
+                    </div>
+                </div>
+
+                <div style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 2.5rem; border-radius: 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+                    <div style="background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); color: #fff; padding: 1.5rem; border-radius: 15px; margin-bottom: 1.5rem; text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 0.5rem;">🎓</div>
+                        <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Became an Instructor</h3>
+                        <p style="font-size: 0.95rem; opacity: 0.9;">Sadia's Achievement</p>
+                    </div>
+                    <p style="color: #555; line-height: 1.8; margin-bottom: 1rem;">Sadia started as a Basic Course student and fell in love with teaching. After gaining experience, she joined our institute as an instructor and now trains new beauticians.</p>
+                    <div style="background: #fff; padding: 1.5rem; border-radius: 10px; border-left: 4px solid #01411C;">
+                        <p style="color: #01411C; font-weight: bold; margin-bottom: 0.5rem;">Current Achievement:</p>
+                        <p style="color: #555; font-size: 0.95rem;">Position: Senior Instructor</p>
+                        <p style="color: #555; font-size: 0.95rem;">Students Trained: 500+</p>
+                        <p style="color: #555; font-size: 0.95rem;">Specialization: Hair & Makeup</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities & Amenities -->
+    <section style="padding: 4rem 2rem; background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title">Our World-Class Facilities</h2>
+            <p class="section-subtitle">Modern infrastructure designed for professional training</p>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 2.5rem;">
+                <div style="background: #fff; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); text-align: center;">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); border-radius: 50%; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: #fff;">💺</div>
+                    <h3 style="color: #01411C; margin-bottom: 1rem; font-size: 1.3rem;">Air-Conditioned Classrooms</h3>
+                    <p style="color: #555; line-height: 1.8;">Comfortable, spacious classrooms with modern seating arrangements and excellent lighting for detailed work.</p>
+                </div>
+
+                <div style="background: #fff; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); text-align: center;">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); border-radius: 50%; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: #fff;">💄</div>
+                    <h3 style="color: #01411C; margin-bottom: 1rem; font-size: 1.3rem;">Professional Training Salon</h3>
+                    <p style="color: #555; line-height: 1.8;">Fully equipped training salon where students practice on real clients under expert supervision.</p>
+                </div>
+
+                <div style="background: #fff; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); text-align: center;">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); border-radius: 50%; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: #fff;">🔧</div>
+                    <h3 style="color: #01411C; margin-bottom: 1rem; font-size: 1.3rem;">Modern Equipment</h3>
+                    <p style="color: #555; line-height: 1.8;">Latest professional-grade tools and equipment used in top salons including steamers, dryers, and specialty tools.</p>
+                </div>
+
+                <div style="background: #fff; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); text-align: center;">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); border-radius: 50%; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: #fff;">📚</div>
+                    <h3 style="color: #01411C; margin-bottom: 1rem; font-size: 1.3rem;">Resource Library</h3>
+                    <p style="color: #555; line-height: 1.8;">Extensive collection of beauty magazines, reference books, and digital learning materials.</p>
+                </div>
+
+                <div style="background: #fff; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); text-align: center;">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); border-radius: 50%; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: #fff;">🪑</div>
+                    <h3 style="color: #01411C; margin-bottom: 1rem; font-size: 1.3rem;">Makeup Stations</h3>
+                    <p style="color: #555; line-height: 1.8;">Individual makeup stations with professional mirrors, lighting, and workspace for each student.</p>
+                </div>
+
+                <div style="background: #fff; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); text-align: center;">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); border-radius: 50%; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: #fff;">🧴</div>
+                    <h3 style="color: #01411C; margin-bottom: 1rem; font-size: 1.3rem;">Premium Products</h3>
+                    <p style="color: #555; line-height: 1.8;">Training with high-quality international beauty brands and professional-grade products.</p>
+                </div>
+
+                <div style="background: #fff; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); text-align: center;">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); border-radius: 50%; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: #fff;">🚻</div>
+                    <h3 style="color: #01411C; margin-bottom: 1rem; font-size: 1.3rem;">Clean Facilities</h3>
+                    <p style="color: #555; line-height: 1.8;">Hygienic washrooms, prayer areas, and common spaces maintained to the highest standards.</p>
+                </div>
+
+                <div style="background: #fff; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); text-align: center;">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); border-radius: 50%; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: #fff;">🅿️</div>
+                    <h3 style="color: #01411C; margin-bottom: 1rem; font-size: 1.3rem;">Parking Available</h3>
+                    <p style="color: #555; line-height: 1.8;">Secure parking space available for students and visitors coming by personal or public transport.</p>
+                </div>
+
+                <div style="background: #fff; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); text-align: center;">
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); border-radius: 50%; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: #fff;">📱</div>
+                    <h3 style="color: #01411C; margin-bottom: 1rem; font-size: 1.3rem;">Digital Learning Tools</h3>
+                    <p style="color: #555; line-height: 1.8;">Access to online tutorials, video demonstrations, and digital course materials for enhanced learning.</p>
+                </div>
+            </div>
+
+            <div style="background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); color: #fff; padding: 3rem 2rem; border-radius: 20px; margin-top: 3rem; text-align: center;">
+                <h3 style="font-size: 2rem; margin-bottom: 1.5rem;">🏢 Visit Our Campus</h3>
+                <p style="font-size: 1.1rem; line-height: 1.8; max-width: 800px; margin: 0 auto;">We invite you to visit our state-of-the-art training facility and see for yourself why Max Green is the #1 choice for beautician training in Karachi. Schedule a campus tour today!</p>
+                <a href="ApplyNow.html" style="display: inline-block; margin-top: 2rem; padding: 1.2rem 3rem; background: #fff; color: #01411C; text-decoration: none; border-radius: 50px; font-weight: bold; font-size: 1.1rem; transition: all 0.3s;">Schedule Campus Visit →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="container">
+            <h2>Ready to Start Your Beauty Career?</h2>
+            <p>Join hundreds of successful graduates from Max Green Skill Development Institute</p>
+
+            <div class="contact-info">
+                <div class="contact-card">
+                    <h3>📍 Visit Us</h3>
+                    <p>Shaheed Makhdoom Bilawal Society</p>
+                    <p>Near Sachal Goth & Safoora Chowrangi</p>
+                    <p>Ghazi Goth, Karachi, 75300</p>
+                    <p>Sindh, Pakistan</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>📞 Call Us</h3>
+                    <p><strong>Sir Munsif Lashari</strong></p>
+                    <a href="tel:+923333900728">+92 333 3900728</a>
+                    <a href="tel:+923703926106">+92 370 3926106</a>
+                    <p style="margin-top: 1rem;"><strong>Office Hours:</strong></p>
+                    <p>Monday – Saturday: 8:00 AM – 2:00 PM</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>📧 Email Us</h3>
+                    <a href="mailto:maxgreensdi9@gmail.com">maxgreensdi9@gmail.com</a>
+                    <a href="mailto:info@maxgreenskills.org">info@maxgreenskills.org</a>
+                    <p style="margin-top: 1.5rem;"><strong>Get Social:</strong></p>
+                    <p>Follow us for updates and student success stories</p>
+                </div>
+            </div>
+
+            <div class="hero-buttons" style="margin-top: 3rem;">
+                <a href="ApplyNow.html" class="btn btn-primary">Apply for Admission</a>
+                <a href="beautician.html" class="btn btn-secondary">View Detailed Courses</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Also On Section -->
+    <section class="also-on-section" style="background: #f0f0f0; padding: 3rem 2rem; margin-top: 2rem;">
+        <div class="container" style="max-width: 1200px; margin: 0 auto;">
+            <div style="text-align: center; padding: 2rem; background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); border-radius: 10px;">
+                <h2 style="color: white; margin-bottom: 1.5rem; font-size: 2rem;">Explore More</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; max-width: 1000px; margin: 0 auto;">
+                    <a href="about.html" style="color: white; text-decoration: none; padding: 1.5rem; background: rgba(255,255,255,0.1); border-radius: 8px; transition: transform 0.3s, background 0.3s; display: block;">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1.2rem;">About Us</h3>
+                        <p style="margin: 0; font-size: 0.9rem;">Learn about our mission</p>
+                    </a>
+                    <a href="skills.html" style="color: white; text-decoration: none; padding: 1.5rem; background: rgba(255,255,255,0.1); border-radius: 8px; transition: transform 0.3s, background 0.3s; display: block;">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1.2rem;">Skills & Training</h3>
+                        <p style="margin: 0; font-size: 0.9rem;">Discover our courses</p>
+                    </a>
+                    <a href="beautician.html" style="color: white; text-decoration: none; padding: 1.5rem; background: rgba(255,255,255,0.1); border-radius: 8px; transition: transform 0.3s, background 0.3s; display: block;">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1.2rem;">Beautician Courses</h3>
+                        <p style="margin: 0; font-size: 0.9rem;">Professional training</p>
+                    </a>
+                    <a href="gallery.html" style="color: white; text-decoration: none; padding: 1.5rem; background: rgba(255,255,255,0.1); border-radius: 8px; transition: transform 0.3s, background 0.3s; display: block;">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1.2rem;">Gallery</h3>
+                        <p style="margin: 0; font-size: 0.9rem;">Photo gallery</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Year 2026 Message Section -->
+    <section style="padding: 4rem 2rem; background: linear-gradient(135deg, #01411C 0%, #0C6839 50%, #ffffff 100%); position: relative;">
+        <div style="max-width: 1000px; margin: 0 auto; text-align: center; color: #fff; position: relative; z-index: 1;">
+            <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem; text-shadow: 0 2px 10px rgba(0,0,0,0.3);">✨ New Year 2026 | Max Green Skill Development Organisation ✨</h2>
+
+            <p style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 1.5rem; opacity: 0.95;">As the dawn of 2026 unfolds, we welcome a year filled with new hopes, new dreams, and new opportunities 🌱</p>
+
+            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem; background: rgba(255,255,255,0.15); padding: 1.5rem; border-radius: 10px; backdrop-filter: blur(10px);">At Max Green Skill Development Organisation, this new year is not just a change of date — it is a renewed commitment to empower youth, uplift communities, and build a skilled, confident, and self-reliant Pakistan 🇵🇰</p>
+
+            <div style="background: rgba(255,255,255,0.1); padding: 2rem; border-radius: 15px; margin: 2rem 0; text-align: left; backdrop-filter: blur(10px);">
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem; text-align: center;">💚 In 2026, we pledge to:</h3>
+                <ul style="list-style: none; padding: 0; font-size: 1.1rem; line-height: 2;">
+                    <li style="margin-bottom: 0.8rem;">• Create more opportunities for skill development</li>
+                    <li style="margin-bottom: 0.8rem;">• Transform potential into progress</li>
+                    <li style="margin-bottom: 0.8rem;">• Turn dreams into sustainable careers</li>
+                    <li style="margin-bottom: 0.8rem;">• Serve with honesty, passion, and purpose</li>
+                </ul>
+                <p style="margin-top: 1.5rem; font-style: italic; font-size: 1.05rem;">Every skill learned is a step toward dignity.<br>Every trained hand is a step toward a brighter future.</p>
+            </div>
+
+            <div style="margin: 2rem 0; padding: 1.5rem; background: rgba(255,255,255,0.2); border-radius: 10px; backdrop-filter: blur(10px);">
+                <p style="font-size: 1.2rem; margin-bottom: 1rem;">🌟 May 2026 bring growth, success, peace, and prosperity for all.</p>
+                <p style="font-size: 1.1rem;">Together, let's shape a future where skills lead to success and hope leads to change.</p>
+            </div>
+
+            <h3 style="font-size: 2rem; margin: 2rem 0; text-shadow: 0 2px 10px rgba(0,0,0,0.3);">✨ Happy New Year 2026! ✨</h3>
+
+            <div style="border-top: 2px solid rgba(255,255,255,0.3); padding-top: 1.5rem; margin-top: 2rem;">
+                <p style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem;">Max Green Skill Development Organisation</p>
+                <p style="font-size: 1rem; opacity: 0.9;">Empowering Skills | Transforming Lives | Building Futures</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container" style="max-width: 1200px; margin: 0 auto; text-align: center;">
+            <p style="margin-bottom: 0.5rem;"><strong>Max Green Skill Development Organization (MGSDO)</strong></p>
+            <p style="font-size: 0.95rem; margin-bottom: 1rem;">Empowering communities through education and skill development since 2010</p>
+            <p style="font-size: 0.9rem; opacity: 0.8; margin-bottom: 0.5rem;">
+                Registered & Certified With: STEVTA (2015) • Trade Testing Board (2015) • ACCP (2019) • FBR (2015) • SRB (2024) • BBSHRRDB (Govt of Sindh) • NVTECH
+            </p>
+            <p style="margin-top: 1.5rem;">&copy; 2026 Max Green Skill Development Organization. All Rights Reserved.</p>
+            <p style="font-size: 0.85rem; opacity: 0.7; margin-top: 0.5rem;">Powered by Junaid Ul Haque Sheikh - MERN Full Stack Developer</p>
+        </div>
+    </footer>
+</body>
+</html>

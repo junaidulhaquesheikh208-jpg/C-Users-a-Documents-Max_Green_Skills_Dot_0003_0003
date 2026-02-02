@@ -1,0 +1,21 @@
+# Render.com Configuration for Max Green Skills Development Organisation
+# https://render.com/docs/yaml-spec
+
+services:
+  - type: web
+    name: maxgreenskills
+    env: node
+    region: singapore
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: HOST
+        value: 0.0.0.0
+      - key: ALLOWED_ORIGINS
+        value: https://maxgreenskills.org,https://www.maxgreenskills.org

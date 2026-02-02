@@ -1,0 +1,91 @@
+════════════════════════════════════════════════════════════════
+   MAXGREENSKILLS.ORG - FILES TO UPLOAD
+════════════════════════════════════════════════════════════════
+
+📌 IMPORTANT: Yeh sab files upload karne hain server pe!
+
+════════════════════════════════════════════════════════════════
+✅ HTML FILES (13 files)
+════════════════════════════════════════════════════════════════
+1.  index.html
+2.  about.html
+3.  skills.html
+4.  beautician.html
+5.  projects.html
+6.  Events.html
+7.  gallery.html
+8.  contact.html
+9.  ApplyNow.html
+10. OurTeam.html
+11. OurPartners.html
+12. curriculum.html
+13. newspaper_archive.html
+
+════════════════════════════════════════════════════════════════
+✅ CSS & JAVASCRIPT FILES (2 files)
+════════════════════════════════════════════════════════════════
+14. style.css
+15. script.js
+
+════════════════════════════════════════════════════════════════
+✅ SERVER FILES (5 files)
+════════════════════════════════════════════════════════════════
+16. server.js
+17. package.json
+18. ecosystem.config.js
+19. .env
+20. .htaccess
+
+════════════════════════════════════════════════════════════════
+✅ IMAGES FOLDER (1 folder)
+════════════════════════════════════════════════════════════════
+21. Images/  (complete folder with all images inside)
+
+════════════════════════════════════════════════════════════════
+📂 OPTIONAL FILES (Documentation - not required for website)
+════════════════════════════════════════════════════════════════
+- README.md
+- DEPLOYMENT.md
+- QUICK_DEPLOY.md
+- DEPLOYMENT_SUMMARY.md
+- DEPLOY_NOW.md
+- .gitignore
+- .env.example
+
+════════════════════════════════════════════════════════════════
+📊 TOTAL FILES TO UPLOAD: 21 (20 files + 1 folder)
+════════════════════════════════════════════════════════════════
+
+🎯 UPLOAD LOCATION:
+   cPanel: public_html/
+   VPS:    /var/www/maxgreenskills.org/
+
+════════════════════════════════════════════════════════════════
+⚠️ IMPORTANT NOTES:
+════════════════════════════════════════════════════════════════
+
+1. ✅ Make sure Images/ folder mein sab images hain
+2. ✅ .env file ko edit karke production values dalein
+3. ✅ .htaccess file zaroor upload karein (security ke liye)
+4. ✅ server.js, package.json zaroor upload karein
+
+════════════════════════════════════════════════════════════════
+🚀 NEXT STEPS AFTER UPLOAD:
+════════════════════════════════════════════════════════════════
+
+1. Setup Node.js App in cPanel
+2. Run: npm install --production
+3. Start the application
+4. Enable SSL certificate
+5. Visit: https://maxgreenskills.org
+
+════════════════════════════════════════════════════════════════
+📖 Complete deployment guide: Read DEPLOY_NOW.md
+════════════════════════════════════════════════════════════════
+
+✅ All files ready!
+✅ 0 vulnerabilities!
+✅ Production ready!
+✅ Ready to deploy!
+
+Good Luck! 🎉

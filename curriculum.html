@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum - Max Green Skill Development Organisation</title>
+    <link rel="stylesheet" href="styles/image-resizing.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+
+        /* Navigation */
+        nav {
+            background: #2c3e50;
+            color: #fff;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        nav .logo img {
+            height: 50px;
+            width: auto;
+            display: block;
+            border-radius: 5px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        /* Dropdown Menu */
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #2c3e50;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+            z-index: 1001;
+            top: 100%;
+            left: 0;
+            border-radius: 5px;
+        }
+
+        .dropdown-content a {
+            color: white;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            font-size: 0.9rem;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #34495e;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        /* Main Content */
+        main {
+            margin-top: 80px;
+            min-height: 100vh;
+            padding: 3rem 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        /* CEO Header */
+        .ceo-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem;
+            background: linear-gradient(135deg, #01411C 0%, #0C6839 50%, #ffffff 100%);
+            border-radius: 15px;
+            color: #fff;
+        }
+
+        .ceo-header img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #fff;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            margin-bottom: 1rem;
+        }
+
+        .ceo-header h3 {
+            font-size: 1.5rem;
+            margin: 0.5rem 0;
+        }
+
+        .ceo-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Curriculum Section */
+        h1 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+
+        .curriculum-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 3rem;
+        }
+
+        .curriculum-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .curriculum-item {
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .curriculum-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .curriculum-item h3 {
+            background: linear-gradient(135deg, #01411C 0%, #0C6839 100%);
+            color: white;
+            padding: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .curriculum-item ul {
+            padding: 1.5rem;
+            list-style-type: none;
+        }
+
+        .curriculum-item ul li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+        }
+
+        .curriculum-item ul li:last-child {
+            border-bottom: none;
+        }
+
+        .curriculum-item ul li::before {
+            content: "✓";
+            color: #01411C;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+
+        .curriculum-overview {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 3rem;
+        }
+
+        .curriculum-overview h2 {
+            color: #01411C;
+            margin-bottom: 1.5rem;
+        }
+
+        .curriculum-overview p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .curriculum-overview ul {
+            padding-left: 1.5rem;
+            margin: 1rem 0;
+        }
+
+        .curriculum-overview li {
+            margin-bottom: 0.5rem;
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        .social-links {
+            margin-bottom: 1rem;
+        }
+
+        .social-links a {
+            color: #fff;
+            margin: 0 1rem;
+            font-size: 1.5rem;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            color: #3498db;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1rem;
+                font-size: 0.9rem;
+            }
+
+            .curriculum-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="Images/545699008_1164632362388756_1766609887083236766_n.jpg" alt="Logo">
+                </a>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="curriculum.html">Curriculum</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="Events.html">Events</a></li>
+                <li><a href="OurTeam.html">Our Team</a></li>
+                <li><a href="OurPartners.html">Partners</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="ApplyNow.html">Apply Now</a></li>
+                <!-- Also On Dropdown -->
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Also On</a>
+                    <div class="dropdown-content">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About</a>
+                        <a href="skills.html">Skills</a>
+                        <a href="curriculum.html">Curriculum</a>
+                        <a href="projects.html">Projects</a>
+                        <a href="Events.html">Events</a>
+                        <a href="OurTeam.html">Our Team</a>
+                        <a href="OurPartners.html">Partners</a>
+                        <a href="gallery.html">Gallery</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="ApplyNow.html">Apply Now</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <!-- CEO Header -->
+            <div class="ceo-header">
+                <img src="Images/605218803_1254729573379034_5478013278588725627_n.jpg"
+                     alt="Mr. Munsif Lashari - CEO"
+                     style="width: 50%; height: auto;">
+                <h3>Mr. Munsif Lashari</h3>
+                <p>CEO, Max Green Skill Development Organisation</p>
+            </div>
+
+            <!-- Curriculum Content -->
+            <h1>Our Curriculum</h1>
+            <p class="curriculum-subtitle">Comprehensive Skill Development Programs for Professional Growth</p>
+
+            <div class="curriculum-overview">
+                <h2>Curriculum Overview</h2>
+                <p>At Max Green Skill Development Organisation, our curriculum is designed to provide comprehensive, industry-relevant training that empowers individuals with practical skills for sustainable employment and entrepreneurship. Our programs combine theoretical knowledge with hands-on experience to ensure our graduates are job-ready and competitive in today's market.</p>
+                
+                <p>Our curriculum is regularly updated to align with industry standards and emerging market trends, ensuring that our students receive the most current and relevant training available.</p>
+                
+                <ul>
+                    <li><strong>Duration:</strong> Programs range from 3 to 12 months depending on the specialization</li>
+                    <li><strong>Certification:</strong> All programs include industry-recognized certification</li>
+                    <li><strong>Practical Training:</strong> 70% hands-on practice, 30% theoretical learning</li>
+                    <li><strong>Job Placement:</strong> Career guidance and placement assistance provided</li>
+                    <li><strong>Flexible Scheduling:</strong> Morning, evening, and weekend batches available</li>
+                </ul>
+            </div>
+
+            <div class="curriculum-overview">
+                <h2>Program Details</h2>
+                <p>Each of our programs is carefully structured to provide both theoretical knowledge and practical skills. Our curriculum follows international standards and is regularly updated to meet current industry demands.</p>
+            </div>
+
+            <div class="curriculum-grid">
+                <div class="curriculum-item">
+                    <h3>Computer Technology</h3>
+                    <ul>
+                        <li>Basic Computer Operations</li>
+                        <li>Microsoft Office Suite</li>
+                        <li>Internet & Email Management</li>
+                        <li>Computer Hardware & Maintenance</li>
+                        <li>Networking Fundamentals</li>
+                        <li>Web Development Basics</li>
+                        <li>Database Management</li>
+                        <li>Graphics Design</li>
+                        <li>Programming Fundamentals</li>
+                        <li>Digital Marketing Essentials</li>
+                    </ul>
+                </div>
+
+                <div class="curriculum-item">
+                    <h3>Beautician & Cosmetology</h3>
+                    <ul>
+                        <li>Facial Treatments</li>
+                        <li>Makeup Artistry</li>
+                        <li>Hair Styling & Cutting</li>
+                        <li>Nail Care & Manicure</li>
+                        <li>Skincare & Treatments</li>
+                        <li>Salon Management</li>
+                        <li>Customer Service</li>
+                        <li>Business Development</li>
+                        <li>Advanced Beauty Techniques</li>
+                        <li>Product Knowledge</li>
+                    </ul>
+                </div>
+
+                <div class="curriculum-item">
+                    <h3>Electrical & Electronics</h3>
+                    <ul>
+                        <li>Basic Electrical Principles</li>
+                        <li>House Wiring</li>
+                        <li>Motor Control Systems</li>
+                        <li>Electronic Components</li>
+                        <li>Circuit Design</li>
+                        <li>Power Systems</li>
+                        <li>Renewable Energy</li>
+                        <li>Instrumentation</li>
+                        <li>PLC Programming</li>
+                        <li>Maintenance & Troubleshooting</li>
+                    </ul>
+                </div>
+
+                <div class="curriculum-item">
+                    <h3>Business & Entrepreneurship</h3>
+                    <ul>
+                        <li>Business Planning</li>
+                        <li>Marketing Strategies</li>
+                        <li>Financial Management</li>
+                        <li>Leadership Skills</li>
+                        <li>Project Management</li>
+                        <li>Digital Marketing</li>
+                        <li>Customer Relations</li>
+                        <li>Quality Control</li>
+                        <li>Supply Chain Management</li>
+                        <li>Business Law & Ethics</li>
+                    </ul>
+                </div>
+
+                <div class="curriculum-item">
+                    <h3>Language & Communication</h3>
+                    <ul>
+                        <li>English Communication</li>
+                        <li>Business Communication</li>
+                        <li>Public Speaking</li>
+                        <li>Resume Writing</li>
+                        <li>Interview Skills</li>
+                        <li>Professional Etiquette</li>
+                        <li>Interpersonal Skills</li>
+                        <li>Team Collaboration</li>
+                        <li>Report Writing</li>
+                        <li>Presentations Skills</li>
+                    </ul>
+                </div>
+
+                <div class="curriculum-item">
+                    <h3>Healthcare Support</h3>
+                    <ul>
+                        <li>Basic Healthcare Skills</li>
+                        <li>Patient Care</li>
+                        <li>Medical Terminology</li>
+                        <li>First Aid & CPR</li>
+                        <li>Medical Office Procedures</li>
+                        <li>Healthcare Ethics</li>
+                        <li>Record Keeping</li>
+                        <li>Communication in Healthcare</li>
+                        <li>Vital Signs Monitoring</li>
+                        <li>Medication Assistance</li>
+                    </ul>
+                </div>
+
+                <div class="curriculum-item">
+                    <h3>Textile & Fashion Design</h3>
+                    <ul>
+                        <li>Fabric Selection & Care</li>
+                        <li>Pattern Making</li>
+                        <li>Garment Construction</li>
+                        <li>Embroidery & Embellishment</li>
+                        <li>Fashion Illustration</li>
+                        <li>Tailoring Techniques</li>
+                        <li>Machine Operation</li>
+                        <li>Quality Control</li>
+                        <li>Design Software</li>
+                        <li>Business Skills for Fashion</li>
+                    </ul>
+                </div>
+
+                <div class="curriculum-item">
+                    <h3>Automotive Technology</h3>
+                    <ul>
+                        <li>Engine Systems</li>
+                        <li>Electrical Systems</li>
+                        <li>Brake Systems</li>
+                        <li>Transmission Systems</li>
+                        <li>Diagnosis & Troubleshooting</li>
+                        <li>Maintenance Procedures</li>
+                        <li>Auto Body Repair</li>
+                        <li>Painting Techniques</li>
+                        <li>Customer Service</li>
+                        <li>Shop Management</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="curriculum-overview" style="margin-top: 3rem;">
+                <h2>Learning Methodology</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                    <div>
+                        <h3 style="color: #01411C; margin-bottom: 1rem;">Hands-On Training</h3>
+                        <p>Our curriculum emphasizes practical learning with 70% hands-on training in simulated work environments. Students gain real-world experience using industry-standard equipment and tools.</p>
+                    </div>
+                    <div>
+                        <h3 style="color: #01411C; margin-bottom: 1rem;">Expert Instructors</h3>
+                        <p>All our instructors are experienced professionals with extensive industry backgrounds who provide personalized attention and mentorship to each student.</p>
+                    </div>
+                    <div>
+                        <h3 style="color: #01411C; margin-bottom: 1rem;">Industry Partnerships</h3>
+                        <p>We maintain strong relationships with employers and industry leaders to ensure our curriculum meets current market demands and provides placement opportunities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Also On Section -->
+    <section class="also-on-section" style="background: #f0f0f0; padding: 3rem 2rem; margin-top: 2rem;">
+        <div class="container" style="max-width: 1200px; margin: 0 auto;">
+            <div style="text-align: center; padding: 2rem; background: linear-gradient(135deg, #01411C 0%, #0C6839 100%); border-radius: 10px;">
+                <h2 style="color: white; margin-bottom: 1.5rem; font-size: 2rem;">Explore More</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; max-width: 1200px; margin: 0 auto;">
+                    <a href="Home.html" style="color: white; text-decoration: none; padding: 1.2rem; background: rgba(255,255,255,0.1); border-radius: 8px; transition: transform 0.3s, background 0.3s; display: block;">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1rem;">Home</h3>
+                        <p style="margin: 0; font-size: 0.8rem;">Main page</p>
+                    </a>
+                    <a href="about.html" style="color: white; text-decoration: none; padding: 1.2rem; background: rgba(255,255,255,0.1); border-radius: 8px; transition: transform 0.3s, background 0.3s; display: block;">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1rem;">About</h3>
+                        <p style="margin: 0; font-size: 0.8rem;">Learn more</p>
+                    </a>
+                    <a href="skills.html" style="color: white; text-decoration: none; padding: 1.2rem; background: rgba(255,255,255,0.1); border-radius: 8px; transition: transform 0.3s, background 0.3s; display: block;">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1rem;">Skills</h3>
+                        <p style="margin: 0; font-size: 0.8rem;">Training programs</p>
+                    </a>
+                    <a href="projects.html" style="color: white; text-decoration: none; padding: 1.2rem; background: rgba(255,255,255,0.1); border-radius: 8px; transition: transform 0.3s, background 0.3s; display: block;">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1rem;">Projects</h3>
+                        <p style="margin: 0; font-size: 0.8rem;">Our initiatives</p>
+                    </a>
+                    <a href="Events.html" style="color: white; text-decoration: none; padding: 1.2rem; background: rgba(255,255,255,0.1); border-radius: 8px; transition: transform 0.3s, background 0.3s; display: block;">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1rem;">Events</h3>
+                        <p style="margin: 0; font-size: 0.8rem;">Activities</p>
+                    </a>
+                    <a href="OurTeam.html" style="color: white; text-decoration: none; padding: 1.2rem; background: rgba(255,255,255,0.1); border-radius: 8px; transition: transform 0.3s, background 0.3s; display: block;">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1rem;">Our Team</h3>
+                        <p style="margin: 0; font-size: 0.8rem;">Meet us</p>
+                    </a>
+                    <a href="OurPartners.html" style="color: white; text-decoration: none; padding: 1.2rem; background: rgba(255,255,255,0.1); border-radius: 8px; transition: transform 0.3s, background 0.3s; display: block;">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1rem;">Partners</h3>
+                        <p style="margin: 0; font-size: 0.8rem;">Collaborations</p>
+                    </a>
+                    <a href="gallery.html" style="color: white; text-decoration: none; padding: 1.2rem; background: rgba(255,255,255,0.1); border-radius: 8px; transition: transform 0.3s, background 0.3s; display: block;">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1rem;">Gallery</h3>
+                        <p style="margin: 0; font-size: 0.8rem;">Photos</p>
+                    </a>
+                    <a href="contact.html" style="color: white; text-decoration: none; padding: 1.2rem; background: rgba(255,255,255,0.1); border-radius: 8px; transition: transform 0.3s, background 0.3s; display: block;">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1rem;">Contact</h3>
+                        <p style="margin: 0; font-size: 0.8rem;">Get in touch</p>
+                    </a>
+                    <a href="ApplyNow.html" style="color: white; text-decoration: none; padding: 1.2rem; background: rgba(255,255,255,0.1); border-radius: 8px; transition: transform 0.3s, background 0.3s; display: block;">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1rem;">Apply Now</h3>
+                        <p style="margin: 0; font-size: 0.8rem;">Join us</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Year 2026 Message Section -->
+    <section style="padding: 4rem 2rem; background: linear-gradient(135deg, #01411C 0%, #0C6839 50%, #ffffff 100%); position: relative;">
+        <div style="max-width: 1000px; margin: 0 auto; text-align: center; color: #fff; position: relative; z-index: 1;">
+            <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem; text-shadow: 0 2px 10px rgba(0,0,0,0.3);">✨ New Year 2026 | Max Green Skill Development Organisation ✨</h2>
+            <p style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 1.5rem; opacity: 0.95;">As the dawn of 2026 unfolds, we welcome a year filled with new hopes, new dreams, and new opportunities 🌱</p>
+            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem; background: rgba(255,255,255,0.15); padding: 1.5rem; border-radius: 10px; backdrop-filter: blur(10px);">At Max Green Skill Development Organisation, this new year is not just a change of date — it is a renewed commitment to empower youth, uplift communities, and build a skilled, confident, and self-reliant Pakistan 🇵🇰</p>
+            <div style="background: rgba(255,255,255,0.1); padding: 2rem; border-radius: 15px; margin: 2rem 0; text-align: left; backdrop-filter: blur(10px);">
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem; text-align: center;">💚 In 2026, we pledge to:</h3>
+                <ul style="list-style: none; padding: 0; font-size: 1.1rem; line-height: 2;">
+                    <li style="margin-bottom: 0.8rem;">• Create more opportunities for skill development</li>
+                    <li style="margin-bottom: 0.8rem;">• Transform potential into progress</li>
+                    <li style="margin-bottom: 0.8rem;">• Turn dreams into sustainable careers</li>
+                    <li style="margin-bottom: 0.8rem;">• Serve with honesty, passion, and purpose</li>
+                </ul>
+                <p style="margin-top: 1.5rem; font-style: italic; font-size: 1.05rem;">Every skill learned is a step toward dignity.<br>Every trained hand is a step toward a brighter future.</p>
+            </div>
+            <div style="margin: 2rem 0; padding: 1.5rem; background: rgba(255,255,255,0.2); border-radius: 10px; backdrop-filter: blur(10px);">
+                <p style="font-size: 1.2rem; margin-bottom: 1rem;">🌟 May 2026 bring growth, success, peace, and prosperity for all.</p>
+                <p style="font-size: 1.1rem;">Together, let's shape a future where skills lead to success and hope leads to change.</p>
+            </div>
+            <h3 style="font-size: 2rem; margin: 2rem 0; text-shadow: 0 2px 10px rgba(0,0,0,0.3);">✨ Happy New Year 2026! ✨</h3>
+            <div style="border-top: 2px solid rgba(255,255,255,0.3); padding-top: 1.5rem; margin-top: 2rem;">
+                <p style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem;">Max Green Skill Development Organisation</p>
+                <p style="font-size: 1rem; opacity: 0.9;">Empowering Skills | Transforming Lives | Building Futures</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container" style="max-width: 1200px; margin: 0 auto;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; text-align: left; margin-bottom: 2rem;">
+                <div>
+                    <h3 style="margin-bottom: 1rem; color: #fff; font-size: 1.3rem;">Max Green</h3>
+                    <h4 style="margin-bottom: 0.5rem; color: #fff;">Skill Development Organization</h4>
+                    <p style="line-height: 1.8; font-size: 0.95rem;">Established in 2010, MGSDO is dedicated to empowering communities through education, skill development, and social welfare initiatives across Pakistan.</p>
+                    <div style="margin-top: 1rem;">
+                        <p style="margin-bottom: 0.5rem;"><strong>Registered & Certified With:</strong></p>
+                        <p style="font-size: 0.9rem; line-height: 1.6;">STEVTA (2015) • Trade Testing Board (2015)<br>ACCP (2019) • FBR (2015) • SRB (2024)</p>
+                    </div>
+                </div>
+                <div>
+                    <h3 style="margin-bottom: 1rem; color: #fff;">Address</h3>
+                    <p style="line-height: 1.8;">
+                        Shaheed Makhdoom Bilawal Society<br>
+                        Near Sachal Goth & Safoora Chowrangi<br>
+                        Ghazi Goth, Karachi, 75300<br>
+                        Sindh, Pakistan
+                    </p>
+                    <div style="margin-top: 1.5rem;">
+                        <h4 style="margin-bottom: 0.5rem; color: #fff;">Office Hours</h4>
+                        <p>Monday – Saturday<br>8:00 AM – 2:00 PM</p>
+                    </div>
+                </div>
+                <div>
+                    <h3 style="margin-bottom: 1rem; color: #fff;">Contact</h3>
+                    <p style="margin-bottom: 1rem;"><strong>Sir Munsif Lashari</strong></p>
+                    <p style="line-height: 1.8;">
+                        📞 <a href="tel:+923333900728" style="color: #fff; text-decoration: none;">+92 333 3900728</a><br>
+                        📞 <a href="tel:+923703926106" style="color: #fff; text-decoration: none;">+92 370 3926106</a>
+                    </p>
+                    <div style="margin-top: 1.5rem;">
+                        <p style="margin-bottom: 0.5rem;"><strong>Email</strong></p>
+                        <p style="line-height: 1.6;">
+                            <a href="mailto:maxgreensdi9@gmail.com" style="color: #fff; text-decoration: none;">maxgreensdi9@gmail.com</a><br>
+                            <a href="mailto:info@maxgreenskills.org" style="color: #fff; text-decoration: none;">info@maxgreenskills.org</a>
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <h3 style="margin-bottom: 1rem; color: #fff;">Making Professional Websites</h3>
+                    <p style="margin-bottom: 0.5rem;"><strong>Contact: Junaid Ul Haque Sheikh</strong></p>
+                    <p style="line-height: 1.8; font-size: 0.9rem;">
+                        <a href="https://wa.me/923359033554" style="color: #fff; text-decoration: none; display: block;">📱 +92 335 9033554</a>
+                        <a href="https://wa.me/923343046525" style="color: #fff; text-decoration: none; display: block;">📱 +92 334 3046525</a>
+                        <a href="https://wa.me/923323605926" style="color: #fff; text-decoration: none; display: block;">📱 +92 332 3605926</a>
+                        <a href="https://wa.me/923320213589" style="color: #fff; text-decoration: none; display: block;">📱 +92 332 0213589</a>
+                        <a href="https://wa.me/923372135310" style="color: #fff; text-decoration: none; display: block;">📱 +92 337 2135310</a>
+                        <a href="https://wa.me/923368068664" style="color: #fff; text-decoration: none; display: block;">📱 +92 336 8068664</a>
+                    </p>
+                </div>
+            </div>
+            <div style="border-top: 1px solid rgba(255,255,255,0.2); padding-top: 1.5rem; text-align: center;">
+                <p style="margin-bottom: 0.5rem;">&copy; 2026 Max Green Skill Development Organisation (MGSDO). All Rights Reserved.</p>
+                <p style="font-size: 0.9rem; opacity: 0.8;">Powered by Junaid Ul Haque Sheikh - MERN Full Stack Developer</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

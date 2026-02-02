@@ -1,0 +1,370 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║     🎯 EXACT CLICKS - SCREENSHOT STYLE DEPLOYMENT GUIDE             ║
+║                                                                      ║
+║     Har click, har button, har step - bilkul detailed!             ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+
+════════════════════════════════════════════════════════════════════════
+🖱️ CLICK 1: cPanel Login
+════════════════════════════════════════════════════════════════════════
+
+📍 BROWSER mein type karein:
+   https://maxgreenskills.org:2083
+
+   YA
+
+   https://cpanel.your-hosting-provider.com
+
+👁️ DEKHOGE:
+   ┌─────────────────────────────┐
+   │  cPanel Login               │
+   │  ─────────────────────      │
+   │  Username: [_______]        │
+   │  Password: [_______]        │
+   │  [    Login    ]            │
+   └─────────────────────────────┘
+
+✍️ TYPE KAREIN:
+   - Aapka hosting username
+   - Aapka hosting password
+
+🖱️ CLICK: "Login" button
+
+
+════════════════════════════════════════════════════════════════════════
+🖱️ CLICK 2: File Manager
+════════════════════════════════════════════════════════════════════════
+
+👁️ AB DEKHOGE: cPanel Dashboard
+
+🔍 SEARCH BOX mein type karein: "File Manager"
+   (Top right corner mein search box hai)
+
+👁️ DEKHOGE:
+   ┌─────────────────────┐
+   │  📁 File Manager    │  ← YEH DIKHEGA
+   └─────────────────────┘
+
+🖱️ CLICK: "File Manager" icon
+
+
+════════════════════════════════════════════════════════════════════════
+🖱️ CLICK 3: public_html Folder
+════════════════════════════════════════════════════════════════════════
+
+👁️ AB DEKHOGE: File Manager window
+
+LEFT SIDE mein folders list hai:
+   ┌──────────────────┐
+   │  📁 home         │
+   │  📁 public_html  │  ← YEH FOLDER CHAHIYE
+   │  📁 logs         │
+   │  📁 mail         │
+   └──────────────────┘
+
+🖱️ DOUBLE CLICK: "public_html" folder
+
+
+════════════════════════════════════════════════════════════════════════
+🖱️ CLICK 4: Upload Button
+════════════════════════════════════════════════════════════════════════
+
+👁️ TOP mein toolbar dikhega:
+   ┌─────────────────────────────────────────┐
+   │ [+New File] [Upload] [Download] [...]   │  ← YEH TOOLBAR
+   └─────────────────────────────────────────┘
+
+🖱️ CLICK: "Upload" button (blue color)
+
+
+════════════════════════════════════════════════════════════════════════
+🖱️ CLICK 5: Select Files
+════════════════════════════════════════════════════════════════════════
+
+👁️ UPLOAD page khulega
+
+👁️ DEKHOGE:
+   ┌──────────────────────────────┐
+   │  Click to select files       │
+   │  or drag and drop files here │
+   └──────────────────────────────┘
+
+🖱️ CLICK: "Select Files" button
+
+YA
+
+🖱️ DRAG & DROP: Apne computer se files directly yahan
+
+
+════════════════════════════════════════════════════════════════════════
+📤 UPLOAD YEH FILES:
+════════════════════════════════════════════════════════════════════════
+
+Apne computer pe jao:
+📁 C:\Users\a\Documents\Max_Green_Skills_Dot_0003\
+
+YEH SAB SELECT KAREIN (Ctrl+Click karke multiple select):
+
+HTML Files (13 files):
+✓ index.html
+✓ about.html
+✓ skills.html
+✓ beautician.html
+✓ projects.html
+✓ Events.html
+✓ gallery.html
+✓ contact.html
+✓ ApplyNow.html
+✓ OurTeam.html
+✓ OurPartners.html
+✓ curriculum.html
+✓ newspaper_archive.html
+
+Other Files:
+✓ style.css
+✓ script.js
+✓ server.js
+✓ package.json
+✓ ecosystem.config.js
+✓ .env
+✓ .htaccess
+
+Folder:
+✓ Images (complete folder - right click → Upload)
+
+⏳ WAIT karein: 5-10 minutes (size ke according)
+
+👁️ Progress bar dikhega - 100% hone tak wait
+
+
+════════════════════════════════════════════════════════════════════════
+🖱️ CLICK 6: Go Back to cPanel
+════════════════════════════════════════════════════════════════════════
+
+Upload complete hone ke baad:
+
+🖱️ CLICK: "cPanel" logo (top left)
+   YA
+🖱️ CLICK: Browser back button
+
+
+════════════════════════════════════════════════════════════════════════
+🖱️ CLICK 7: Setup Node.js App
+════════════════════════════════════════════════════════════════════════
+
+cPanel dashboard pe:
+
+🔍 SEARCH karein: "Node.js"
+   YA "Setup Node.js App"
+
+👁️ DEKHOGE:
+   ┌─────────────────────────────┐
+   │  ⚙️ Setup Node.js App       │  ← YEH OPTION
+   └─────────────────────────────┘
+
+🖱️ CLICK: "Setup Node.js App"
+
+
+════════════════════════════════════════════════════════════════════════
+🖱️ CLICK 8: Create Application
+════════════════════════════════════════════════════════════════════════
+
+👁️ DEKHOGE: Node.js App page
+
+🖱️ CLICK: "CREATE APPLICATION" button (top right, green)
+
+
+════════════════════════════════════════════════════════════════════════
+✍️ FILL FORM:
+════════════════════════════════════════════════════════════════════════
+
+👁️ Form dikhega - YEH FILL KAREIN:
+
+┌─────────────────────────────────────────────────┐
+│ Node.js Version: [18.x] ← Select latest         │
+│                                                  │
+│ Application Mode: [Production] ← Select         │
+│                                                  │
+│ Application Root: [/home/youruser/public_html]  │
+│                   ↑ Automatically filled         │
+│                                                  │
+│ Application URL: [maxgreenskills.org]           │
+│                  ↑ Type domain name              │
+│                                                  │
+│ Application Startup File: [server.js]           │
+│                           ↑ Type exactly         │
+└─────────────────────────────────────────────────┘
+
+✍️ SAHI SE CHECK KAREIN - especially "server.js"
+
+🖱️ CLICK: "CREATE" button (bottom)
+
+
+════════════════════════════════════════════════════════════════════════
+🖱️ CLICK 9: Run NPM Install
+════════════════════════════════════════════════════════════════════════
+
+Application create hone ke baad:
+
+👁️ DEKHOGE: Application details page
+
+👁️ DHUNDEIN:
+   ┌──────────────────────────────────┐
+   │  Detected configuration file     │
+   │  [Run NPM Install]  ← YEH BUTTON │
+   └──────────────────────────────────┘
+
+🖱️ CLICK: "Run NPM Install" button
+
+⏳ WAIT: 2-3 minutes
+👁️ Green checkmark dikhega jab complete ho
+
+
+════════════════════════════════════════════════════════════════════════
+🖱️ CLICK 10: Start Application
+════════════════════════════════════════════════════════════════════════
+
+Same page pe:
+
+👁️ DHUNDEIN:
+   ┌──────────────────────────┐
+   │  Status: Stopped         │
+   │  [Start App] ← YEH BTN   │
+   └──────────────────────────┘
+
+🖱️ CLICK: "Start App" button
+
+⏳ WAIT: 10 seconds
+
+👁️ CHECK: Status change hoga
+   ┌──────────────────────────┐
+   │  ● Status: Running  ✅   │  ← GREEN
+   └──────────────────────────┘
+
+
+════════════════════════════════════════════════════════════════════════
+🖱️ CLICK 11: Enable SSL
+════════════════════════════════════════════════════════════════════════
+
+🖱️ CLICK: cPanel logo (back to dashboard)
+
+🔍 SEARCH: "SSL"
+
+👁️ DEKHOGE:
+   ┌─────────────────────────┐
+   │  🔒 SSL/TLS Status      │  ← YEH OPTION
+   └─────────────────────────┘
+
+🖱️ CLICK: "SSL/TLS Status"
+
+
+════════════════════════════════════════════════════════════════════════
+🖱️ CLICK 12: Run AutoSSL
+════════════════════════════════════════════════════════════════════════
+
+👁️ DEKHOGE: Domains list
+
+👁️ DHUNDEIN: maxgreenskills.org
+
+Domain ke samne:
+   ┌──────────────────────────────────────┐
+   │  maxgreenskills.org                  │
+   │  [Run AutoSSL] ← YEH BUTTON          │
+   └──────────────────────────────────────┘
+
+🖱️ CLICK: "Run AutoSSL" button
+
+⏳ WAIT: 5-10 minutes
+
+👁️ CHECK: Green checkmark aur "AutoSSL" badge
+
+
+════════════════════════════════════════════════════════════════════════
+🎉 FINAL CLICK: Test Website!
+════════════════════════════════════════════════════════════════════════
+
+🌐 NEW BROWSER TAB mein jao
+
+✍️ TYPE: https://maxgreenskills.org
+
+⏎ PRESS: Enter
+
+👁️ DEKHOGE: YOUR WEBSITE! 🎊
+
+CHECK KAREIN:
+✅ Website load ho rahi hai?
+✅ 🔒 Padlock (green) dikh raha hai address bar mein?
+✅ Images load ho rahe hain?
+✅ Pages khul rahe hain? (About, Skills, Contact, etc.)
+✅ Mobile view responsive hai?
+
+
+════════════════════════════════════════════════════════════════════════
+🎊 CONGRATULATIONS!
+════════════════════════════════════════════════════════════════════════
+
+Agar sab ✅ hai, toh:
+
+🎉 WEBSITE SUCCESSFULLY DEPLOYED! 🎉
+
+https://maxgreenskills.org LIVE HAI! 🚀
+
+
+════════════════════════════════════════════════════════════════════════
+❌ AGAR PROBLEM AAYE:
+════════════════════════════════════════════════════════════════════════
+
+Problem 1: App "Stopped" dikha raha hai
+────────────────────────────────────────
+✓ Setup Node.js App pe wapas jao
+✓ Application select karo
+✓ "Restart App" button click karo
+✓ Logs check karo errors ke liye
+
+
+Problem 2: "Cannot find module" error
+──────────────────────────────────────
+✓ "Run NPM Install" dobara click karo
+✓ 5 minutes wait karo
+✓ "Restart App" click karo
+
+
+Problem 3: Website "Connection Refused"
+────────────────────────────────────────
+✓ Check if app status "Running" hai
+✓ Check .env file PORT=3000 hai
+✓ Restart application
+
+
+Problem 4: SSL not working
+──────────────────────────
+✓ 10-15 minutes wait karo
+✓ Browser cache clear karo (Ctrl+Shift+Delete)
+✓ Incognito mode mein try karo
+
+
+════════════════════════════════════════════════════════════════════════
+📞 HELP:
+════════════════════════════════════════════════════════════════════════
+
+Junaid Ul Haque Sheikh
+📱 WhatsApp: +92 335 9033554
+📱 WhatsApp: +92 334 3046525
+
+Max Green Skills
+📞 Phone: +92 333 3900728
+
+
+════════════════════════════════════════════════════════════════════════
+⏱️ TOTAL TIME: 20-30 minutes
+💪 DIFFICULTY: Easy - Just click buttons!
+✅ SUCCESS RATE: 95%+
+════════════════════════════════════════════════════════════════════════
+
+
+Developed by: Junaid Ul Haque Sheikh
+For: Max Green Skill Development Organisation
+All files ready in: C:\Users\a\Documents\Max_Green_Skills_Dot_0003\

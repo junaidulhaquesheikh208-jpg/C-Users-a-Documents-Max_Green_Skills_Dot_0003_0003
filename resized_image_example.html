@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resized Image Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .image-container {
+            margin: 20px 0;
+        }
+        .original-image {
+            border: 2px solid #ccc;
+            margin-right: 20px;
+        }
+        .resized-image {
+            border: 2px solid #007acc;
+        }
+        .caption {
+            font-weight: bold;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Image Resizing Example</h1>
+    
+    <div class="image-container">
+        <h2>Original Image (100%)</h2>
+        <img src="Images/605218803_1254729573379034_5478013278588725627_n.jpg" alt="Mr. Munsif Lashari" class="original-image">
+        <div class="caption">Original Size</div>
+    </div>
+    
+    <div class="image-container">
+        <h2>Resized Image (25%)</h2>
+        <!-- Using width and height attributes to resize to 25% -->
+        <img src="Images/605218803_1254729573379034_5478013278588725627_n.jpg" 
+             alt="Mr. Munsif Lashari" 
+             style="width: 25%; height: auto;" 
+             class="resized-image">
+        <div class="caption">Resized to 25% of original size</div>
+    </div>
+    
+    <div class="image-container">
+        <h2>Alternative Method - Using CSS Class</h2>
+        <!-- Using CSS class to resize to 25% -->
+        <img src="Images/605218803_1254729573379034_5478013278588725627_n.jpg" 
+             alt="Mr. Munsif Lashari" 
+             class="resized-image-css">
+        <div class="caption">Resized using CSS class</div>
+    </div>
+
+    <style>
+        .resized-image-css {
+            width: 25%;
+            height: auto;
+        }
+    </style>
+</body>
+</html>

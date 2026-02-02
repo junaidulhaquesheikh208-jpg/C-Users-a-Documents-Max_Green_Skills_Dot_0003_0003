@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sindhi Newspaper Archive - December 11, 2025</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #333;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            direction: ltr;
+        }
+
+        header p {
+            color: #666;
+            font-size: 1.2em;
+            direction: ltr;
+        }
+
+        .newspaper-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(600px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .newspaper-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .newspaper-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .newspaper-header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .newspaper-header h2 {
+            font-size: 1.8em;
+            margin-bottom: 10px;
+            direction: ltr;
+        }
+
+        .newspaper-header .date {
+            font-size: 1em;
+            opacity: 0.9;
+            direction: ltr;
+        }
+
+        .newspaper-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .newspaper-image:hover {
+            transform: scale(1.02);
+        }
+
+        .newspaper-content {
+            padding: 25px;
+        }
+
+        .newspaper-content h3 {
+            color: #1e3c72;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+            direction: rtl;
+        }
+
+        .newspaper-content .text-content {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 15px;
+            direction: rtl;
+            text-align: right;
+            line-height: 2;
+            font-size: 1.1em;
+        }
+
+        .newspaper-content .meta-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 2px solid #eee;
+        }
+
+        .meta-item {
+            background: #667eea;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            direction: ltr;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: #28a745;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: background 0.3s ease;
+            font-weight: bold;
+        }
+
+        .download-btn:hover {
+            background: #218838;
+        }
+
+        /* Modal for image viewing */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.9);
+            overflow: auto;
+        }
+
+        .modal-content {
+            margin: auto;
+            display: block;
+            max-width: 90%;
+            max-height: 90%;
+            position: relative;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .close {
+            position: absolute;
+            top: 20px;
+            right: 40px;
+            color: #f1f1f1;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        .close:hover {
+            color: #bbb;
+        }
+
+        footer {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .newspaper-grid {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            .newspaper-header h2 {
+                font-size: 1.4em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sindhi Newspaper Archive</h1>
+            <p>December 11, 2025 - Digital Edition</p>
+        </header>
+
+        <div class="newspaper-grid">
+            <!-- Newspaper 1: The Daily Ibrat -->
+            <div class="newspaper-card">
+                <div class="newspaper-header">
+                    <h2>The Daily Ibrat</h2>
+                    <div class="date">Hyderabad Edition | 11 December 2025</div>
+                </div>
+                <img src="Images/605549678_1254730180045640_4944608038315977061_n.jpg" alt="Max Green Team" class="newspaper-image" onclick="openModal(this.src)">
+                <div class="newspaper-content">
+                    <h3>عنوان: لوابڑکر اسامی حزبی خاندانی لوتیالین</h3>
+                    <div class="text-content">
+                        <p><strong>بزرگی خبر:</strong> میجر کرین اسکل ڈیولپمنٹ آرگنائزیشن مختلف اکیڈمی استال لڳائڻا پینل ڊسٽريکٹن پین منعقد</p>
+                        <p>تفصیلی رپورٹ اخبار میں دیکھیں۔</p>
+                    </div>
+                    <div class="meta-info">
+                        <span class="meta-item">Year 18, Issue 51</span>
+                        <span class="meta-item">68 Years (1958-2025)</span>
+                        <span class="meta-item">Hyderabad</span>
+                    </div>
+                    <a href="newspaper_text_extraction.txt" class="download-btn" download>Download Text Extract</a>
+                </div>
+            </div>
+
+            <!-- Newspaper 2: Daily Sindh Affairs -->
+            <div class="newspaper-card">
+                <div class="newspaper-header">
+                    <h2>Daily Sindh Affairs</h2>
+                    <div class="date">Karachi Edition | 11 December 2025</div>
+                </div>
+                <img src="Images/605549678_1254730180045640_4944608038315977061_n.jpg" alt="Max Green Team" class="newspaper-image" onclick="openModal(this.src)">
+                <div class="newspaper-content">
+                    <h3>عنوان: بین الاقوامی انسانی حقن جی تنظیم جو سیمینار</h3>
+                    <div class="text-content">
+                        <p><strong>بزرگی خبر:</strong> مني پر بین الاقوامی انساني حقن جی تنظیم جو سیمینار منعقد</p>
+                        <p>خالد پاچو سیمینار جی صدارت ڪئي، سندھ جی ڌیوڌی نریجی اسسٹنٹ شرکت ڪئي</p>
+                    </div>
+                    <div class="meta-info">
+                        <span class="meta-item">Volume 15, Issue 308</span>
+                        <span class="meta-item">Price: 20 Rupees</span>
+                        <span class="meta-item">Karachi</span>
+                    </div>
+                    <a href="newspaper_text_extraction_page2.txt" class="download-btn" download>Download Text Extract</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Also On Section -->
+        <section class="also-on-section">
+            <div class="container">
+                <div class="explore-section">
+                    <h2>Explore More</h2>
+                    <div class="explore-grid">
+                        <a href="about.html">
+                            <h3>About Us</h3>
+                            <p>Learn about our mission</p>
+                        </a>
+                        <a href="skills.html">
+                            <h3>Skills & Training</h3>
+                            <p>Discover our courses</p>
+                        </a>
+                        <a href="beautician.html">
+                            <h3>Beautician Courses</h3>
+                            <p>Professional training</p>
+                        </a>
+                        <a href="gallery.html">
+                            <h3>Gallery</h3>
+                            <p>Photo gallery</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p><strong>Sindhi Newspaper Digital Archive</strong></p>
+            <p>Preserving Sindhi journalism and culture through digital archiving</p>
+            <p>Contact: info@sindhiarchive.com | www.dailyibrat.com</p>
+        </footer>
+    </div>
+
+    <!-- Modal for image viewing -->
+    <div id="imageModal" class="modal" onclick="closeModal()">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <script>
+        function openModal(src) {
+            const modal = document.getElementById('imageModal');
+            const modalImg = document.getElementById('modalImage');
+            modal.style.display = 'block';
+            modalImg.src = src;
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('imageModal');
+            modal.style.display = 'none';
+        }
+
+        // Close modal on ESC key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>

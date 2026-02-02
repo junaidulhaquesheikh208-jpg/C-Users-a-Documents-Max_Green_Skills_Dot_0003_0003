@@ -1,0 +1,310 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║   🚀 MAX GREEN SKILLS - SIMPLE DEPLOYMENT GUIDE (URDU/ENGLISH)     ║
+║                                                                      ║
+║        https://maxgreenskills.org pe deploy karne ke liye          ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+
+⚠️ IMPORTANT: Main directly aapke server pe deploy NAHI kar sakta!
+              Lekin main aapko EXACT STEPS bata raha hoon! 👇
+
+
+════════════════════════════════════════════════════════════════════════
+📋 DEPLOYMENT METHOD 1: cPANEL (SABSE AASAN)
+════════════════════════════════════════════════════════════════════════
+
+STEP 1: cPanel Login Karein
+────────────────────────────
+🌐 Browser mein jao: https://maxgreenskills.org:2083
+   (Ya apne hosting provider ka cPanel link)
+
+👤 Username aur password enter karein
+✅ Login click karein
+
+
+STEP 2: File Manager Open Karein
+─────────────────────────────────
+🔍 cPanel mein "File Manager" search karein
+📁 Click karein "File Manager"
+📂 "public_html" folder open karein
+
+
+STEP 3: Files Upload Karein
+────────────────────────────
+📤 "Upload" button click karein (top right)
+
+YEH FILES SELECT KAREIN (is folder se):
+┌─────────────────────────────────────┐
+│ ✓ index.html                        │
+│ ✓ about.html                        │
+│ ✓ skills.html                       │
+│ ✓ beautician.html                   │
+│ ✓ projects.html                     │
+│ ✓ Events.html                       │
+│ ✓ gallery.html                      │
+│ ✓ contact.html                      │
+│ ✓ ApplyNow.html                     │
+│ ✓ OurTeam.html                      │
+│ ✓ OurPartners.html                  │
+│ ✓ curriculum.html                   │
+│ ✓ newspaper_archive.html            │
+│ ✓ style.css                         │
+│ ✓ script.js                         │
+│ ✓ server.js                         │
+│ ✓ package.json                      │
+│ ✓ ecosystem.config.js               │
+│ ✓ .env                              │
+│ ✓ .htaccess                         │
+│ ✓ Images/ (complete folder)         │
+└─────────────────────────────────────┘
+
+⏳ Upload hone tak wait karein (5-10 minutes)
+
+
+STEP 4: Node.js Setup Karein
+─────────────────────────────
+🏠 cPanel dashboard pe wapas jao
+🔍 Search karein "Setup Node.js App" ya "Node.js"
+📝 Click karein
+
+Yeh form fill karein:
+┌─────────────────────────────────────────────────┐
+│ Node.js Version: 18.x (latest)                  │
+│ Application Mode: Production                    │
+│ Application Root: /home/username/public_html    │
+│ Application URL: maxgreenskills.org             │
+│ Application Startup File: server.js             │
+└─────────────────────────────────────────────────┘
+
+✅ "CREATE" button click karein
+
+
+STEP 5: Dependencies Install Karein
+────────────────────────────────────
+Same page pe:
+🔘 "Run NPM Install" button click karein
+
+YA
+
+Terminal use karein:
+┌─────────────────────────────────────┐
+│ cd ~/public_html                    │
+│ npm install --production            │
+└─────────────────────────────────────┘
+
+⏳ Wait karein 2-3 minutes
+
+
+STEP 6: Application Start Karein
+─────────────────────────────────
+"Setup Node.js App" page pe:
+▶️ "START APP" button click karein
+
+✅ Status "Running" hona chahiye (green)
+
+
+STEP 7: SSL Certificate Enable Karein
+──────────────────────────────────────
+🏠 cPanel dashboard pe jao
+🔍 Search "SSL/TLS Status"
+📝 Click karein
+
+Domain ke samne:
+🔐 "Run AutoSSL" click karein
+
+⏳ Wait karein 5-10 minutes
+✅ Certificate install ho jayega
+
+
+STEP 8: Test Your Website!
+───────────────────────────
+🌐 Browser mein jao: https://maxgreenskills.org
+
+CHECK KAREIN:
+✅ Website load ho rahi hai?
+✅ 🔒 Padlock icon dikh raha hai?
+✅ Images load ho rahe hain?
+✅ All pages khul rahe hain?
+✅ Contact form kaam kar raha hai?
+✅ Mobile pe responsive hai?
+
+🎉 SAB ✅ HAI? CONGRATULATIONS! WEBSITE LIVE HAI! 🎊
+
+
+════════════════════════════════════════════════════════════════════════
+📋 DEPLOYMENT METHOD 2: VPS SERVER (ADVANCED)
+════════════════════════════════════════════════════════════════════════
+
+Agar aapke pass VPS hai (AWS, Digital Ocean, etc.):
+
+STEP 1: SSH se Connect Karein
+──────────────────────────────
+ssh root@your-server-ip
+
+
+STEP 2: Node.js Install Karein
+───────────────────────────────
+curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+sudo apt install -y nodejs
+
+
+STEP 3: PM2 Install Karein
+───────────────────────────
+sudo npm install -g pm2
+
+
+STEP 4: Folder Banao
+─────────────────────
+sudo mkdir -p /var/www/maxgreenskills.org
+cd /var/www/maxgreenskills.org
+
+
+STEP 5: Files Upload Karein
+────────────────────────────
+FileZilla ya SCP use karke sab files upload karein
+
+
+STEP 6: Dependencies Install
+─────────────────────────────
+npm install --production
+
+
+STEP 7: PM2 se Start Karein
+────────────────────────────
+pm2 start ecosystem.config.js
+pm2 save
+pm2 startup
+
+
+STEP 8: Nginx Setup
+────────────────────
+[Complete steps DEPLOY_NOW.md file mein hain]
+
+
+STEP 9: SSL Install
+────────────────────
+sudo certbot --nginx -d maxgreenskills.org
+
+
+════════════════════════════════════════════════════════════════════════
+❌ COMMON PROBLEMS & SOLUTIONS
+════════════════════════════════════════════════════════════════════════
+
+Problem 1: "Website not loading"
+─────────────────────────────────
+✓ Check if app is running in cPanel
+✓ Click "Restart App"
+✓ Check if all files uploaded
+
+
+Problem 2: "SSL not working"
+─────────────────────────────
+✓ Wait 10-15 minutes for certificate
+✓ Clear browser cache
+✓ Try incognito mode
+
+
+Problem 3: "Images not showing"
+────────────────────────────────
+✓ Make sure Images/ folder uploaded
+✓ Check folder name is "Images" (capital I)
+✓ Refresh page (Ctrl+F5)
+
+
+Problem 4: "Port already in use"
+─────────────────────────────────
+✓ Edit .env file
+✓ Change PORT=3000 to PORT=3001
+✓ Restart application
+
+
+════════════════════════════════════════════════════════════════════════
+📞 HELP CHAHIYE?
+════════════════════════════════════════════════════════════════════════
+
+Website Developer:
+──────────────────
+Junaid Ul Haque Sheikh
+📱 WhatsApp: +92 335 9033554
+📱 WhatsApp: +92 334 3046525
+
+Max Green Skills:
+─────────────────
+📞 Phone: +92 333 3900728
+📧 Email: info@maxgreenskills.org
+
+
+════════════════════════════════════════════════════════════════════════
+✅ FINAL CHECKLIST
+════════════════════════════════════════════════════════════════════════
+
+Before Starting:
+□ Hosting account ready hai
+□ cPanel login details hai
+□ Domain DNS configured hai
+□ All files is folder mein hain
+
+After Deployment:
+□ https://maxgreenskills.org load ho rahi hai
+□ SSL padlock icon dikh raha hai
+□ All pages kaam kar rahe hain
+□ Images show ho rahe hain
+□ Contact form submit ho raha hai
+□ Mobile view theek hai
+
+
+════════════════════════════════════════════════════════════════════════
+🎯 QUICK SUMMARY
+════════════════════════════════════════════════════════════════════════
+
+Main aapke liye SAB KUCH ready kar chuka hoon! ✅
+
+Coding: ✅ COMPLETE
+Files: ✅ READY
+Documentation: ✅ COMPLETE
+
+Ab SIRF YEH KARNA HAI:
+1. cPanel login karein
+2. Files upload karein (File Manager)
+3. Node.js app setup karein
+4. NPM Install click karein
+5. Start App click karein
+6. SSL enable karein
+7. Test karein!
+
+Time: 15-30 minutes
+Difficulty: EASY
+
+Main directly aapke server pe deploy NAHI kar sakta kyunki:
+❌ Mujhe aapke hosting login details nahi hain
+❌ Mujhe server access nahi hai
+❌ Security reasons
+
+Lekin main ne aapke liye COMPLETE package ready kar diya hai!
+Aap EASILY deploy kar sakte ho! 🚀
+
+
+════════════════════════════════════════════════════════════════════════
+💡 EXTRA TIPS
+════════════════════════════════════════════════════════════════════════
+
+1. Step-by-step follow karein, rush mat karein
+2. Har step ke baad check karein kya hua
+3. Error aaye toh screenshot lo
+4. Confused ho toh WhatsApp pe contact karein
+5. Backup le lo pehle se agar kuch hai
+
+
+════════════════════════════════════════════════════════════════════════
+
+🎉 ALL THE BEST! AAPKI WEBSITE JALDI LIVE HOGI! 🚀
+
+════════════════════════════════════════════════════════════════════════
+
+
+Developed by: Junaid Ul Haque Sheikh
+For: Max Green Skill Development Organisation
+Date: January 9, 2026
+Status: READY TO DEPLOY ✅
